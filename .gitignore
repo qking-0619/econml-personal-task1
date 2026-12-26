@@ -1,0 +1,6 @@
+# 课程数据仅本地使用，不上传
+data/
+# Python 与 Jupyter 临时文件
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
