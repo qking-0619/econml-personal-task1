@@ -146,3 +146,8 @@ outputs/
 
 - 四份课程数据仅保留在本地 `data/`，未加入 Git、未上传。
 - 本数据为合成教学数据，结论仅描述样本内特征，不做因果推断，也不外推到真实企业总体或 2019—2024 年以外期间。
+
+## 8. Git 仓库
+
+- 仓库：https://github.com/qking-0619/econml-personal-task1
+- 分支：`master`（提交历史见仓库 Commits 页面）
